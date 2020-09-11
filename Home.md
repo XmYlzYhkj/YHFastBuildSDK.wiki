@@ -5,7 +5,7 @@ YHFastBuildSDK是易惠科技有限公司iOS团队调试项目实时编译的一
 
 如果对其原理感觉兴趣的同学可以去官网查看。
 
-[InjectionIII官方地址](https://github.com/johnno1962/InjectionIII)
+[InjectionIII官网](https://github.com/johnno1962/InjectionIII)
 
 ## 本文主要介绍使用方法
 
